@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Today's Checklist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <div class="checklist-section">
+            <h1>Today's Checklist</h1>
+            <ul id="task-list">
+                <li><input type="checkbox"> Drink warm water</li>
+                <li><input type="checkbox"> Do Yoga for 15 min </li>
+                <li><input type="checkbox"> Prayer before school</li>
+                <li><input type="checkbox"> Finish your lunch</li>
+                <li><input type="checkbox"> Focus on studies</li>
+                <li><input type="checkbox"> Play well</li>
+                <li><input type="checkbox"> 30 min screen-time</li>
+                <li><input type="checkbox"> Clean your room</li>
+                <li><input type="checkbox"> Eat a healthy meal</li>
+                <li><input type="checkbox"> Do book reading</li>
+            </ul>
+            <p id="summary">You have completed 0 of 10 tasks.</p>
+        </div>
+        <div id="reward-container" style="display: none; margin-top: 20px;">
+            <button id="reward-button" onclick="celebrate()">🎁 Claim Your Reward!</button>
+        </div>
+
+        <div class="image-section">
+            <img src="https://th.bing.com/th/id/OIP.-ZAfic4ky5Fwuo1qi-m7AAAAAA?w=220&h=183&c=7&r=0&o=7&dpr=2&pid=1.7&rm=3" alt="Productivity focus">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
